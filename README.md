@@ -26,6 +26,18 @@ node --test
 
 To smoke-test with a real account, use an account page containing a known PDF order. Verify the progress tab reports the started download, then open the saved PDF through **Chrome Downloads**.
 
+### Public website smoke test
+
+The [Playwright smoke test](site/browser.e2e.mjs) checks the deployed homepage on desktop and mobile, including image loading, the GitHub link, and the hosted privacy policy. It needs no SendOwl account. Set `ORDER_PDF_SITE_URL` to target a different deployment.
+
+GitHub Actions runs the behavior suite and this smoke test on pull requests and pushes to `main`.
+
+```shell
+npm ci
+npx playwright install chromium
+npm run test:site
+```
+
 ## Permissions
 
 `activeTab` and `scripting` let the extension read the SendOwl account page after you invoke it and retrieve the order pages in that tab. `downloads` lets it hand the discovered URLs to Chrome. The extension stores no account data and includes no analytics.
