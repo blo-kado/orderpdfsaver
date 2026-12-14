@@ -18,6 +18,7 @@ export function createSite(pages) {
       return new Response(request.method === 'HEAD' ? null : content, {
         headers: {
           'Content-Type': type,
+          'Cache-Control': 'public, no-transform',
           'Content-Security-Policy': "default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'",
           'Referrer-Policy': 'no-referrer',
           'X-Content-Type-Options': 'nosniff',

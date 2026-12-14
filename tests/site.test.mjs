@@ -17,6 +17,7 @@ test('the public homepage links to the same privacy policy bundled in the extens
   assert.match(await home.text(), /href="\/privacy"/);
   const policy = site.fetch(request('/privacy'));
   assert.equal(policy.status, 200);
+  assert.equal(policy.headers.get('Cache-Control'), 'public, no-transform');
   assert.equal(await policy.text(), privacy);
 });
 
