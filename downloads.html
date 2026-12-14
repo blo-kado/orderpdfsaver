@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order PDF Saver</title>
+  <style>
+    body { margin: 0; padding: clamp(24px, 8vw, 120px) 24px; background: #edf3f5; color: #17243e; font: 1rem/1.55 system-ui, sans-serif; }
+    main { box-sizing: border-box; max-width: 690px; margin: 0 auto; padding: clamp(24px, 5vw, 56px); border: 1px solid #d4e1e8; border-radius: 22px; background: white; }
+    header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+    header img { width: 48px; height: 48px; }
+    h1 { margin: 0; font-size: clamp(26px, 4vw, 36px); line-height: 1.15; letter-spacing: -.035em; }
+    h2 { margin: 0; font-size: 1rem; }
+    section { padding: 20px; border-radius: 12px; background: #edf7f5; }
+    #status { margin: 6px 0 0; overflow-wrap: anywhere; }
+    .help { margin: 22px 0 0; color: #475d6c; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/icon128.png" width="48" height="48" alt="">
+      <h1>Order PDF Saver</h1>
+    </header>
+    <section aria-labelledby="progress-heading">
+      <h2 id="progress-heading">Download progress</h2>
+      <p id="status" role="status">Starting scan…</p>
+    </section>
+    <p class="help">Keep this tab and your SendOwl account tab open during the scan. You can check file transfers in Chrome Downloads.</p>
+  </main>
+  <script src="downloads.js"></script>
+</body>
+</html>

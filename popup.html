@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Order PDF Saver</title>
+  <style>
+    body { width: 270px; margin: 0; padding: 16px; font: 14px/1.5 system-ui, sans-serif; color: #17243e; }
+    h1 { margin: 0; font-size: 18px; }
+    p { margin: 8px 0 14px; }
+    button { width: 100%; padding: 9px; border: 0; border-radius: 8px; background: #173458; color: white; cursor: pointer; font: inherit; font-weight: 650; }
+    button:disabled { opacity: .65; cursor: wait; }
+    #status { margin: 10px 0; font-size: 12px; }
+    a { color: #245575; }
+  </style>
+</head>
+<body>
+  <h1>Order PDF Saver</h1>
+  <p>Uses your current SendOwl session to find purchased PDFs on the account page you open.</p>
+  <button id="startBtn" type="button">Download all PDFs</button>
+  <div id="status" role="status"></div>
+  <a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a>
+  <script src="popup.js"></script>
+</body>
+</html>
